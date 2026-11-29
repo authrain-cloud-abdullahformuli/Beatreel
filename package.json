@@ -1,0 +1,24 @@
+{
+  "name": "beatreel",
+  "version": "1.0.0",
+  "description": "Talking-avatar explainer reels from a JSON script: voice, word-synced captions, one animated idea per beat.",
+  "main": "beatreel.py",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "author": "Abdullah Formuli <authrainmedia@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/authrain-cloud-abdullahformuli/Beatreel.git"
+  },
+  "homepage": "https://github.com/authrain-cloud-abdullahformuli/Beatreel#readme",
+  "bugs": {
+    "url": "https://github.com/authrain-cloud-abdullahformuli/Beatreel/issues"
+  },
+  "dependencies": {
+    "@dicebear/collection": "^9.4.2",
+    "@dicebear/core": "^9.4.3",
+    "gsap": "^3.13.0"
+  }
+}
